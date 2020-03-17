@@ -1,7 +1,7 @@
 Install Control-Box-RST
 =======================
 
-**If you only want to build this package to integrate it into your ROS workspace, please read [this page](install_ros) instead.**
+**If you only want to build this package to integrate it into your ROS workspace, please read [this page](Build-ROS-Package) instead.**
 
 Ubuntu
 ------
@@ -23,7 +23,7 @@ Ubuntu
 
 ### Ipopt ###
 
-If you want to include IPOPT, please refer to the [IPOPT section](usage/ipopt).
+If you want to include IPOPT, please refer to the [IPOPT section](ipopt).
 
 **Note that you can speedup IPOPT essentially by compiling it with custom linear solvers!**
 
