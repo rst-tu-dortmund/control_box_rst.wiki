@@ -19,7 +19,7 @@ Ubuntu
 - *Doxygen*:                     Necessary, if the documentation should be compiled (`sudo apt-get install doxygen`).
 - *SuiteSparse*:                 Enables the usage of a wider range of sparse direct linear solvers (`sudo apt-get install libsuitesparse-dev`).
 
-- *QT5* (optionaal):                        Build and extend the GUI (`sudo apt-get install qt5-default`)
+- *QT5* (optional):                        Build and extend the GUI (`sudo apt-get install qt5-default`)
 
 ### Ipopt ###
 
