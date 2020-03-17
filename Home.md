@@ -2,11 +2,11 @@
 
 ## Usage
 
-- [Full Install](usage/install)
-- [Basic ROS Install](usage/install_ros)
-- [IPOPT](usage/ipopt)
+- [Full Install](install)
+- [Basic ROS Install](install_ros)
+- [IPOPT](ipopt)
 
 ## For Developers
 
-- [IDEs](developers/ides)
-- [Debugging](developers/debugging)
+- [IDEs](ides)
+- [Debugging](debugging)
