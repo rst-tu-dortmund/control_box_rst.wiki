@@ -24,8 +24,8 @@ Therefore, invoke cmake with the `CMakeLists.txt` file in the top-level-director
     make
     sudo make install
 
-Make sure to build and install IPOPT according to [this page](ipopt) before.
-You can do it later as well and invoke the last three lines again.
+**Make sure to build and install IPOPT according to [this page](ipopt) before.
+You can do it later as well and invoke the last three lines again.**
 
 ## Catkin Tools
 
