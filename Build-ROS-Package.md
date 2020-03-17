@@ -9,9 +9,11 @@ Unfortunately, you cannot use `catkin_make` to build your workspace if it consis
 
 This one is the best option if you do not plan to change any code in control-box-rst.
 
-Build and install control-box-rst similar to the steps described [here](Build-from-Source).
-But note, current ROS packages like mpc_local_planner do not depend on all features of the control-box-rst package (like RPC, GUI etc.). As building control-box-rst with all features enabled is time and space consuming.
-You might want to build the current ROS configuration by configuring with the `CMakeLists.txt` file in the top-level-directory (where the package.xml is located) and not the one from the `src` folder.
+Build and install control-box-rst similar to the steps described [here](Build-from-Source),
+but note that you may not need all the features. So you might want to follow the steps below:
+
+Current ROS packages like mpc_local_planner do not depend on all features of the control-box-rst package (like RPC, GUI etc.). As building control-box-rst including all features is time and space consuming.
+You might want to build the recommended ROS package by invoking cmake with the `CMakeLists.txt` file in the top-level-directory (where the package.xml is located) and not with the one in the `src` folder.
 
     cd some_folder
     git clone https://github.com/rst-tu-dortmund/control_box_rst.git
