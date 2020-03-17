@@ -8,5 +8,6 @@
 
 ## For Developers
 
+- [Integrate in custom project](Integrate-in-Custom-Project)
 - [IDEs](ides)
 - [Debugging](debugging)
