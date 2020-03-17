@@ -2,8 +2,8 @@
 
 ## Usage
 
-- [Full Install](install)
-- [Basic ROS Install](install_ros)
+- [Build from Source](Build-from-Source)
+- [Build ROS Package](Build-ROS-Package)
 - [IPOPT](ipopt)
 
 ## For Developers
