@@ -29,7 +29,7 @@ If you want to include IPOPT, please refer to the [IPOPT section](ipopt).
 
 ### Compile and install control-box-rst from source ###
 
-**Compile and install:**
+**Build control-box-rst:**
 
 Before compiling, check the CMakeLists.txt.
 Make sure that *CMAKE_BUILD_TYPE* is set to *Release* as long as you do not need to develop new code.
@@ -41,11 +41,16 @@ Make sure that *CMAKE_BUILD_TYPE* is set to *Release* as long as you do not need
     cd build
     cmake ../src
     make
-    sudo make install
 
 You can also use a Cmake gui in order to switch some features on and off.
 If you also want to compile the library with debug information,
 change *CMAKE_BUILD_TYPE* to *Debug*.
+
+**Install control-box-rst**
+
+If you want to install the software, e.g. for packages that depend on it, invoke
+
+    sudo make install
 
 **Run unit tests**
  
