@@ -55,6 +55,7 @@ If you want to install the software, e.g. for packages that depend on it, invoke
 **Run unit tests**
  
 Same as above, but:
+
      cd build
      cmake -D"BUILD_UNIT_TESTS=TRUE" ../src
      make check
