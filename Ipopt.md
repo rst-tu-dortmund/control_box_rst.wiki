@@ -49,6 +49,8 @@ Now build IPOPT:
 
 If you invoke cmake on the control_box_rst package, you should see "IPOPT found".
 Afterward, you can use the *SolverIpopt* solver class in your program.
+In case you compiled Ipopt with HSL, you can now select for example the linear solver `ma57`.
+If you use IPOPT and HSL for your published work, make sure to cite the according to their websites!
 
 ## MacOS
 
